@@ -21,7 +21,16 @@
 },
 
 
-
+{
+"name": "1111 | 🇨🇱",
+"info": "[Bola]",
+"online": "true",
+"image": "https://i.imgur.com/YTaeyss.png",
+"url": "https://tv-90.com/drm/dsports.php",
+"type": "web",
+"referer": "https://pelisjuanita.com/tv/tv/index.php",
+"user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+},
 
 {
 "name": "1 | 🇨🇱",
@@ -35,17 +44,17 @@
 },
 
 {
-"name": "2 | 🇨🇱",
+"name": "22222 | 🇨🇱",
 "info": "[La14HD]",
 "online": "true",
 "image": "https://i.imgur.com/YTaeyss.png",
-"url": "https://pelisjuanita.com/tv/tv/index.php",
+"url": "https://tv-90.com/drm/dsports.php",
 "userAgent": "Mozilla/5.0 (Windows; U; Windows NT 5.1; en-GB; rv:1.8.1.14) Gecko/20080404 Firefox/2.0.0.14",
 "isHost": "true"
 },
 
 {
-"name": "3 | 🇨🇱",
+"name": "33333333 | 🇨🇱",
 "info": "[Tvplus]",
 "online": "true",
 "image": "https://i.imgur.com/YTaeyss.png",
